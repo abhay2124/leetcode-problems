@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 | [3659-partition-array-into-k-distinct-groups](https://github.com/abhay2124/leetcode-problems/tree/master/3659-partition-array-into-k-distinct-groups) |
 | [3721-longest-balanced-subarray-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3721-longest-balanced-subarray-ii) |
+| [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abhay2124/leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/abhay2124/leetcode-problems/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3979-maximum-valid-pair-sum](https://github.com/abhay2124/leetcode-problems/tree/master/3979-maximum-valid-pair-sum) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3508-implement-router](https://github.com/abhay2124/leetcode-problems/tree/master/3508-implement-router) |
+| [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/abhay2124/leetcode-problems/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
 ## Divide and Conquer
 |  |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0943-find-the-shortest-superstring](https://github.com/abhay2124/leetcode-problems/tree/master/0943-find-the-shortest-superstring) |
 | [2317-maximum-xor-after-operations](https://github.com/abhay2124/leetcode-problems/tree/master/2317-maximum-xor-after-operations) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/abhay2124/leetcode-problems/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
+| [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -340,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/abhay2124/leetcode-problems/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/abhay2124/leetcode-problems/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/abhay2124/leetcode-problems/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3979-maximum-valid-pair-sum](https://github.com/abhay2124/leetcode-problems/tree/master/3979-maximum-valid-pair-sum) |
