@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/abhay2124/leetcode-problems/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/abhay2124/leetcode-problems/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [2079-watering-plants](https://github.com/abhay2124/leetcode-problems/tree/master/2079-watering-plants) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/abhay2124/leetcode-problems/tree/master/2281-sum-of-total-strength-of-wizards) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [1583-count-unhappy-friends](https://github.com/abhay2124/leetcode-problems/tree/master/1583-count-unhappy-friends) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/abhay2124/leetcode-problems/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2079-watering-plants](https://github.com/abhay2124/leetcode-problems/tree/master/2079-watering-plants) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abhay2124/leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sweep Line
 |  |
