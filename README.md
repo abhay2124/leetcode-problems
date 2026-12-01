@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/abhay2124/leetcode-problems/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhay2124/leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/abhay2124/leetcode-problems/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2768-number-of-black-blocks](https://github.com/abhay2124/leetcode-problems/tree/master/2768-number-of-black-blocks) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [2866-beautiful-towers-ii](https://github.com/abhay2124/leetcode-problems/tree/master/2866-beautiful-towers-ii) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/abhay2124/leetcode-problems/tree/master/2903-find-indices-with-index-and-value-difference-i) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/abhay2124/leetcode-problems/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2284-sender-with-largest-word-count](https://github.com/abhay2124/leetcode-problems/tree/master/2284-sender-with-largest-word-count) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/abhay2124/leetcode-problems/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2768-number-of-black-blocks](https://github.com/abhay2124/leetcode-problems/tree/master/2768-number-of-black-blocks) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [2949-count-beautiful-substrings-ii](https://github.com/abhay2124/leetcode-problems/tree/master/2949-count-beautiful-substrings-ii) |
 | [3508-implement-router](https://github.com/abhay2124/leetcode-problems/tree/master/3508-implement-router) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/abhay2124/leetcode-problems/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [2768-number-of-black-blocks](https://github.com/abhay2124/leetcode-problems/tree/master/2768-number-of-black-blocks) |
 | [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/abhay2124/leetcode-problems/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/abhay2124/leetcode-problems/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
