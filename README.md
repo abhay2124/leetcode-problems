@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0263-ugly-number](https://github.com/abhay2124/leetcode-problems/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/abhay2124/leetcode-problems/tree/master/0390-elimination-game) |
 | [0507-perfect-number](https://github.com/abhay2124/leetcode-problems/tree/master/0507-perfect-number) |
+| [0650-2-keys-keyboard](https://github.com/abhay2124/leetcode-problems/tree/master/0650-2-keys-keyboard) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/abhay2124/leetcode-problems/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2317-maximum-xor-after-operations](https://github.com/abhay2124/leetcode-problems/tree/master/2317-maximum-xor-after-operations) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/abhay2124/leetcode-problems/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0055-jump-game](https://github.com/abhay2124/leetcode-problems/tree/master/0055-jump-game) |
 | [0392-is-subsequence](https://github.com/abhay2124/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0638-shopping-offers](https://github.com/abhay2124/leetcode-problems/tree/master/0638-shopping-offers) |
+| [0650-2-keys-keyboard](https://github.com/abhay2124/leetcode-problems/tree/master/0650-2-keys-keyboard) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/abhay2124/leetcode-problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0943-find-the-shortest-superstring](https://github.com/abhay2124/leetcode-problems/tree/master/0943-find-the-shortest-superstring) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/abhay2124/leetcode-problems/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
