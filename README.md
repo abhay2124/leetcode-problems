@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0638-shopping-offers](https://github.com/abhay2124/leetcode-problems/tree/master/0638-shopping-offers) |
 | [0650-2-keys-keyboard](https://github.com/abhay2124/leetcode-problems/tree/master/0650-2-keys-keyboard) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/abhay2124/leetcode-problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0818-race-car](https://github.com/abhay2124/leetcode-problems/tree/master/0818-race-car) |
 | [0943-find-the-shortest-superstring](https://github.com/abhay2124/leetcode-problems/tree/master/0943-find-the-shortest-superstring) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/abhay2124/leetcode-problems/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [3193-count-the-number-of-inversions](https://github.com/abhay2124/leetcode-problems/tree/master/3193-count-the-number-of-inversions) |
@@ -409,4 +410,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0943-find-the-shortest-superstring](https://github.com/abhay2124/leetcode-problems/tree/master/0943-find-the-shortest-superstring) |
+## Heuristic Search
+|  |
+| ------- |
+| [0818-race-car](https://github.com/abhay2124/leetcode-problems/tree/master/0818-race-car) |
+## A* Search
+|  |
+| ------- |
+| [0818-race-car](https://github.com/abhay2124/leetcode-problems/tree/master/0818-race-car) |
 <!---LeetCode Topics End-->
