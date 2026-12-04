@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0986-interval-list-intersections](https://github.com/abhay2124/leetcode-problems/tree/master/0986-interval-list-intersections) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/abhay2124/leetcode-problems/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1583-count-unhappy-friends](https://github.com/abhay2124/leetcode-problems/tree/master/1583-count-unhappy-friends) |
+| [1630-arithmetic-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1630-arithmetic-subarrays) |
 | [1664-ways-to-make-a-fair-array](https://github.com/abhay2124/leetcode-problems/tree/master/1664-ways-to-make-a-fair-array) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/abhay2124/leetcode-problems/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0815-bus-routes](https://github.com/abhay2124/leetcode-problems/tree/master/0815-bus-routes) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/abhay2124/leetcode-problems/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/abhay2124/leetcode-problems/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
+| [1630-arithmetic-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1630-arithmetic-subarrays) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/abhay2124/leetcode-problems/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2284-sender-with-largest-word-count](https://github.com/abhay2124/leetcode-problems/tree/master/2284-sender-with-largest-word-count) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/abhay2124/leetcode-problems/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0220-contains-duplicate-iii](https://github.com/abhay2124/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 | [0621-task-scheduler](https://github.com/abhay2124/leetcode-problems/tree/master/0621-task-scheduler) |
 | [0977-squares-of-a-sorted-array](https://github.com/abhay2124/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1630-arithmetic-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1630-arithmetic-subarrays) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/abhay2124/leetcode-problems/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhay2124/leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3606-coupon-code-validator](https://github.com/abhay2124/leetcode-problems/tree/master/3606-coupon-code-validator) |
