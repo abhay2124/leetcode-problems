@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Depth-First Search
 |  |
 | ------- |
+| [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abhay2124/leetcode-problems/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
@@ -424,4 +425,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0818-race-car](https://github.com/abhay2124/leetcode-problems/tree/master/0818-race-car) |
+## Tree
+|  |
+| ------- |
+| [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 <!---LeetCode Topics End-->
