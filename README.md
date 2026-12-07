@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/abhay2124/leetcode-problems/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/abhay2124/leetcode-problems/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [2079-watering-plants](https://github.com/abhay2124/leetcode-problems/tree/master/2079-watering-plants) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Matrix
 |  |
 | ------- |
+| [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
 | [3537-fill-a-special-grid](https://github.com/abhay2124/leetcode-problems/tree/master/3537-fill-a-special-grid) |
 ## Depth-First Search
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abhay2124/leetcode-problems/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 ## Breadth-First Search
@@ -263,11 +266,13 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0815-bus-routes](https://github.com/abhay2124/leetcode-problems/tree/master/0815-bus-routes) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abhay2124/leetcode-problems/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 ## Union-Find
 |  |
 | ------- |
+| [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 ## Graph Theory
 |  |
