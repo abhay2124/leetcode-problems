@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0884-uncommon-words-from-two-sentences](https://github.com/abhay2124/leetcode-problems/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0943-find-the-shortest-superstring](https://github.com/abhay2124/leetcode-problems/tree/master/0943-find-the-shortest-superstring) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/abhay2124/leetcode-problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/abhay2124/leetcode-problems/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/abhay2124/leetcode-problems/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/abhay2124/leetcode-problems/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/abhay2124/leetcode-problems/tree/master/1945-sum-of-digits-of-string-after-convert) |
