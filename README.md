@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/abhay2124/leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/abhay2124/leetcode-problems/tree/master/0035-search-insert-position) |
+| [0222-count-complete-tree-nodes](https://github.com/abhay2124/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/abhay2124/leetcode-problems/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Bit Manipulation
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/abhay2124/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
 | [0638-shopping-offers](https://github.com/abhay2124/leetcode-problems/tree/master/0638-shopping-offers) |
 | [0943-find-the-shortest-superstring](https://github.com/abhay2124/leetcode-problems/tree/master/0943-find-the-shortest-superstring) |
 | [2317-maximum-xor-after-operations](https://github.com/abhay2124/leetcode-problems/tree/master/2317-maximum-xor-after-operations) |
@@ -436,11 +438,13 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Tree
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/abhay2124/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/abhay2124/leetcode-problems/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/abhay2124/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/abhay2124/leetcode-problems/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 <!---LeetCode Topics End-->
