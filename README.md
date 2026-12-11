@@ -283,11 +283,13 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abhay2124/leetcode-problems/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
+| [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/abhay2124/leetcode-problems/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/abhay2124/leetcode-problems/tree/master/0621-task-scheduler) |
+| [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/abhay2124/leetcode-problems/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 ## Ordered Set
 |  |
@@ -447,4 +449,8 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0222-count-complete-tree-nodes](https://github.com/abhay2124/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/abhay2124/leetcode-problems/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/abhay2124/leetcode-problems/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
+## Shortest Path
+|  |
+| ------- |
+| [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/abhay2124/leetcode-problems/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 <!---LeetCode Topics End-->
