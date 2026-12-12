@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
+| [3429-paint-house-iv](https://github.com/abhay2124/leetcode-problems/tree/master/3429-paint-house-iv) |
 | [3508-implement-router](https://github.com/abhay2124/leetcode-problems/tree/master/3508-implement-router) |
 | [3537-fill-a-special-grid](https://github.com/abhay2124/leetcode-problems/tree/master/3537-fill-a-special-grid) |
 | [3606-coupon-code-validator](https://github.com/abhay2124/leetcode-problems/tree/master/3606-coupon-code-validator) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3193-count-the-number-of-inversions](https://github.com/abhay2124/leetcode-problems/tree/master/3193-count-the-number-of-inversions) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3429-paint-house-iv](https://github.com/abhay2124/leetcode-problems/tree/master/3429-paint-house-iv) |
 | [3579-minimum-steps-to-convert-string-with-operations](https://github.com/abhay2124/leetcode-problems/tree/master/3579-minimum-steps-to-convert-string-with-operations) |
 | [3869-count-fancy-numbers-in-a-range](https://github.com/abhay2124/leetcode-problems/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/abhay2124/leetcode-problems/tree/master/3877-minimum-removals-to-achieve-target-xor) |
