@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
 | [3429-paint-house-iv](https://github.com/abhay2124/leetcode-problems/tree/master/3429-paint-house-iv) |
+| [3454-separate-squares-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3454-separate-squares-ii) |
 | [3508-implement-router](https://github.com/abhay2124/leetcode-problems/tree/master/3508-implement-router) |
 | [3537-fill-a-special-grid](https://github.com/abhay2124/leetcode-problems/tree/master/3537-fill-a-special-grid) |
 | [3606-coupon-code-validator](https://github.com/abhay2124/leetcode-problems/tree/master/3606-coupon-code-validator) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/abhay2124/leetcode-problems/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
+| [3454-separate-squares-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3454-separate-squares-ii) |
 | [3508-implement-router](https://github.com/abhay2124/leetcode-problems/tree/master/3508-implement-router) |
 | [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/abhay2124/leetcode-problems/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/abhay2124/leetcode-problems/tree/master/0986-interval-list-intersections) |
+| [3454-separate-squares-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3454-separate-squares-ii) |
 ## Database
 |  |
 | ------- |
@@ -327,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
+| [3454-separate-squares-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3454-separate-squares-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3721-longest-balanced-subarray-ii) |
 ## Rolling Hash
 |  |
