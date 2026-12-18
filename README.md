@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2079-watering-plants](https://github.com/abhay2124/leetcode-problems/tree/master/2079-watering-plants) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
+| [2270-number-of-ways-to-split-array](https://github.com/abhay2124/leetcode-problems/tree/master/2270-number-of-ways-to-split-array) |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/abhay2124/leetcode-problems/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2284-sender-with-largest-word-count](https://github.com/abhay2124/leetcode-problems/tree/master/2284-sender-with-largest-word-count) |
 | [2317-maximum-xor-after-operations](https://github.com/abhay2124/leetcode-problems/tree/master/2317-maximum-xor-after-operations) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/abhay2124/leetcode-problems/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
+| [2270-number-of-ways-to-split-array](https://github.com/abhay2124/leetcode-problems/tree/master/2270-number-of-ways-to-split-array) |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/abhay2124/leetcode-problems/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2949-count-beautiful-substrings-ii](https://github.com/abhay2124/leetcode-problems/tree/master/2949-count-beautiful-substrings-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3721-longest-balanced-subarray-ii) |
