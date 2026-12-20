@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and](https://github.com/abhay2124/leetcode-problems/tree/master/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abhay2124/leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/abhay2124/leetcode-problems/tree/master/3877-minimum-removals-to-achieve-target-xor) |
+| [3905-multi-source-flood-fill](https://github.com/abhay2124/leetcode-problems/tree/master/3905-multi-source-flood-fill) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/abhay2124/leetcode-problems/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3979-maximum-valid-pair-sum](https://github.com/abhay2124/leetcode-problems/tree/master/3979-maximum-valid-pair-sum) |
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/abhay2124/leetcode-problems/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
 | [3537-fill-a-special-grid](https://github.com/abhay2124/leetcode-problems/tree/master/3537-fill-a-special-grid) |
+| [3905-multi-source-flood-fill](https://github.com/abhay2124/leetcode-problems/tree/master/3905-multi-source-flood-fill) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/abhay2124/leetcode-problems/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
+| [3905-multi-source-flood-fill](https://github.com/abhay2124/leetcode-problems/tree/master/3905-multi-source-flood-fill) |
 ## Union-Find
 |  |
 | ------- |
