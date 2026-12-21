@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2949-count-beautiful-substrings-ii](https://github.com/abhay2124/leetcode-problems/tree/master/2949-count-beautiful-substrings-ii) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/abhay2124/leetcode-problems/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3519-count-numbers-with-non-decreasing-digits](https://github.com/abhay2124/leetcode-problems/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/abhay2124/leetcode-problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/abhay2124/leetcode-problems/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/abhay2124/leetcode-problems/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/abhay2124/leetcode-problems/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
+| [3519-count-numbers-with-non-decreasing-digits](https://github.com/abhay2124/leetcode-problems/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3579-minimum-steps-to-convert-string-with-operations](https://github.com/abhay2124/leetcode-problems/tree/master/3579-minimum-steps-to-convert-string-with-operations) |
 | [3606-coupon-code-validator](https://github.com/abhay2124/leetcode-problems/tree/master/3606-coupon-code-validator) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3429-paint-house-iv](https://github.com/abhay2124/leetcode-problems/tree/master/3429-paint-house-iv) |
+| [3519-count-numbers-with-non-decreasing-digits](https://github.com/abhay2124/leetcode-problems/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3579-minimum-steps-to-convert-string-with-operations](https://github.com/abhay2124/leetcode-problems/tree/master/3579-minimum-steps-to-convert-string-with-operations) |
 | [3869-count-fancy-numbers-in-a-range](https://github.com/abhay2124/leetcode-problems/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/abhay2124/leetcode-problems/tree/master/3877-minimum-removals-to-achieve-target-xor) |
