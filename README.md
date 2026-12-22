@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/abhay2124/leetcode-problems/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/abhay2124/leetcode-problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3747-count-distinct-integers-after-removing-zeros](https://github.com/abhay2124/leetcode-problems/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/abhay2124/leetcode-problems/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abhay2124/leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3429-paint-house-iv](https://github.com/abhay2124/leetcode-problems/tree/master/3429-paint-house-iv) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/abhay2124/leetcode-problems/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3579-minimum-steps-to-convert-string-with-operations](https://github.com/abhay2124/leetcode-problems/tree/master/3579-minimum-steps-to-convert-string-with-operations) |
+| [3747-count-distinct-integers-after-removing-zeros](https://github.com/abhay2124/leetcode-problems/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3869-count-fancy-numbers-in-a-range](https://github.com/abhay2124/leetcode-problems/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/abhay2124/leetcode-problems/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/abhay2124/leetcode-problems/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
