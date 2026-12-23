@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/abhay2124/leetcode-problems/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3193-count-the-number-of-inversions](https://github.com/abhay2124/leetcode-problems/tree/master/3193-count-the-number-of-inversions) |
 | [3206-alternating-groups-i](https://github.com/abhay2124/leetcode-problems/tree/master/3206-alternating-groups-i) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/abhay2124/leetcode-problems/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/abhay2124/leetcode-problems/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2591-distribute-money-to-maximum-children](https://github.com/abhay2124/leetcode-problems/tree/master/2591-distribute-money-to-maximum-children) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/abhay2124/leetcode-problems/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2949-count-beautiful-substrings-ii](https://github.com/abhay2124/leetcode-problems/tree/master/2949-count-beautiful-substrings-ii) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/abhay2124/leetcode-problems/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/abhay2124/leetcode-problems/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhay2124/leetcode-problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/abhay2124/leetcode-problems/tree/master/3519-count-numbers-with-non-decreasing-digits) |
