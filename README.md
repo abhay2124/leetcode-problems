@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1905-count-sub-islands](https://github.com/abhay2124/leetcode-problems/tree/master/1905-count-sub-islands) |
 | [2079-watering-plants](https://github.com/abhay2124/leetcode-problems/tree/master/2079-watering-plants) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/abhay2124/leetcode-problems/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
 | [2270-number-of-ways-to-split-array](https://github.com/abhay2124/leetcode-problems/tree/master/2270-number-of-ways-to-split-array) |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/abhay2124/leetcode-problems/tree/master/2281-sum-of-total-strength-of-wizards) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abhay2124/leetcode-problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/abhay2124/leetcode-problems/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/abhay2124/leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 | [3537-fill-a-special-grid](https://github.com/abhay2124/leetcode-problems/tree/master/3537-fill-a-special-grid) |
 | [3721-longest-balanced-subarray-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3721-longest-balanced-subarray-ii) |
 ## Counting
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/abhay2124/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 | [3508-implement-router](https://github.com/abhay2124/leetcode-problems/tree/master/3508-implement-router) |
 | [3607-power-grid-maintenance](https://github.com/abhay2124/leetcode-problems/tree/master/3607-power-grid-maintenance) |
 ## Greedy
@@ -341,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Segment Tree
 |  |
 | ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3454-separate-squares-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3454-separate-squares-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3721-longest-balanced-subarray-ii) |
@@ -478,4 +483,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/abhay2124/leetcode-problems/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 <!---LeetCode Topics End-->
