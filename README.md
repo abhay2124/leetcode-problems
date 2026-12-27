@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhay2124/leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/abhay2124/leetcode-problems/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2768-number-of-black-blocks](https://github.com/abhay2124/leetcode-problems/tree/master/2768-number-of-black-blocks) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/abhay2124/leetcode-problems/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [2866-beautiful-towers-ii](https://github.com/abhay2124/leetcode-problems/tree/master/2866-beautiful-towers-ii) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/abhay2124/leetcode-problems/tree/master/2903-find-indices-with-index-and-value-difference-i) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2179-count-good-triplets-in-an-array](https://github.com/abhay2124/leetcode-problems/tree/master/2179-count-good-triplets-in-an-array) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/abhay2124/leetcode-problems/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/abhay2124/leetcode-problems/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/abhay2124/leetcode-problems/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3454-separate-squares-ii](https://github.com/abhay2124/leetcode-problems/tree/master/3454-separate-squares-ii) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/abhay2124/leetcode-problems/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhay2124/leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/abhay2124/leetcode-problems/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/abhay2124/leetcode-problems/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [3606-coupon-code-validator](https://github.com/abhay2124/leetcode-problems/tree/master/3606-coupon-code-validator) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abhay2124/leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/abhay2124/leetcode-problems/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
@@ -372,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0076-minimum-window-substring](https://github.com/abhay2124/leetcode-problems/tree/master/0076-minimum-window-substring) |
 | [0220-contains-duplicate-iii](https://github.com/abhay2124/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/abhay2124/leetcode-problems/tree/master/1839-longest-substring-of-all-vowels-in-order) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/abhay2124/leetcode-problems/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2831-find-the-longest-equal-subarray](https://github.com/abhay2124/leetcode-problems/tree/master/2831-find-the-longest-equal-subarray) |
 | [3206-alternating-groups-i](https://github.com/abhay2124/leetcode-problems/tree/master/3206-alternating-groups-i) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/abhay2124/leetcode-problems/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
