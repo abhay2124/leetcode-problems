@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1370-increasing-decreasing-string](https://github.com/abhay2124/leetcode-problems/tree/master/1370-increasing-decreasing-string) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/abhay2124/leetcode-problems/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/abhay2124/leetcode-problems/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [1880-check-if-word-equals-summation-of-two-words](https://github.com/abhay2124/leetcode-problems/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/abhay2124/leetcode-problems/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2284-sender-with-largest-word-count](https://github.com/abhay2124/leetcode-problems/tree/master/2284-sender-with-largest-word-count) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/abhay2124/leetcode-problems/tree/master/2416-sum-of-prefix-scores-of-strings) |
