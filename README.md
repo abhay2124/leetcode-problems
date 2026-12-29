@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0004-median-of-two-sorted-arrays](https://github.com/abhay2124/leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/abhay2124/leetcode-problems/tree/master/0035-search-insert-position) |
 | [0222-count-complete-tree-nodes](https://github.com/abhay2124/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
+| [0633-sum-of-square-numbers](https://github.com/abhay2124/leetcode-problems/tree/master/0633-sum-of-square-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abhay2124/leetcode-problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/abhay2124/leetcode-problems/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0263-ugly-number](https://github.com/abhay2124/leetcode-problems/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/abhay2124/leetcode-problems/tree/master/0390-elimination-game) |
 | [0507-perfect-number](https://github.com/abhay2124/leetcode-problems/tree/master/0507-perfect-number) |
+| [0633-sum-of-square-numbers](https://github.com/abhay2124/leetcode-problems/tree/master/0633-sum-of-square-numbers) |
 | [0650-2-keys-keyboard](https://github.com/abhay2124/leetcode-problems/tree/master/0650-2-keys-keyboard) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/abhay2124/leetcode-problems/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2317-maximum-xor-after-operations](https://github.com/abhay2124/leetcode-problems/tree/master/2317-maximum-xor-after-operations) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/abhay2124/leetcode-problems/tree/master/0392-is-subsequence) |
+| [0633-sum-of-square-numbers](https://github.com/abhay2124/leetcode-problems/tree/master/0633-sum-of-square-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/abhay2124/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/abhay2124/leetcode-problems/tree/master/0986-interval-list-intersections) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/abhay2124/leetcode-problems/tree/master/1712-ways-to-split-array-into-three-subarrays) |
